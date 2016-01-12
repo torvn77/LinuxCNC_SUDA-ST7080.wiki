@@ -10,8 +10,8 @@
 * [Настройки входа и выхода из траектории](#cam-movement-panel)
 * [Настройки врезания и подачи](#cam-feedrate-panel)
 * [Параметры инструмента](#cam-cutter-panel)
-* [Выбор и настройка параметров станка](#cam-machine-panel)
-* [Объединение траекторий](#cam-chains-panel)
+* [Настройка параметров станка](#cam-machine-panel)
+* [Объединение траекторий](#Объединение-траекторий)
 
 ___
 
@@ -192,7 +192,7 @@ ___
 ___
 
 
-## Выбор и настройка параметров станка
+## Настройка параметров станка
 ![Cam machine](https://cloud.githubusercontent.com/assets/648108/11923628/b834aee0-a77c-11e5-9796-db13660286d5.png)
 
 This panel sets up your machine and the settings are common in the whole file.
