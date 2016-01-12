@@ -48,32 +48,41 @@ ___
 
 * **Simulate operation** - В данный момент кнопка работает только для станков с тремя линейными координатами. 
 При её нажатий производится вычисление имитации обработки материала текущей(ми??) траекторией(ями??).
-При этом точность и подробность имитации зависит от параметров указанных в панели оптимизации ("**CAM Optimisation**??").
-It creates a new object which shows the simulation - the subdivision of the object can be increased, and the resolution of the simulation also depends on simulation sampling raster detail, which is in the optimization panel
+При этом точность и подробность имитации зависит от параметров указанных в  
+панели оптимизации  ("**CAM Optimisation**??").
 
-* **Operation name** - Select this field to change the name of the currently selected operation.
+* **Operation name** - выберите это поле, чтобы изменить название выбранной в данный момент операции.
 
-* **File name** - Name of the gcode file. The file extension used will be determined by the g-code post processor selected. See [Cam Machine panel](#cam-machine-panel) for setting post procesor.
+* **File name** - Путь к файлу с NC программой и задание его имени, при этом расширение файла определяется постпроцессором,  
+выбранным в секции параметров станка (**"CAM Machine"**).  
+Прочитать об этой секции можно здесь: [Настройка параметров станка](#Настройка-параметров-станка)
+.
 
-* **Auto export** - If enabled, the g-code will be automatically generate and saved to the file after the computation of the operation, in the same folder where you saved the project or blend file.
+* **Auto export** - опция автоматического сохрания файла с NC программой после вычисления (траекторий??)  
+в папке сохранёния *.blend файла или проекта.
 
-* **Source of data** - This can be either 1 object, a group of objects, or an image.
+* **Source of data** - Это может быть как 1 объект, группу объектов или изображения.  
+(This can be either 1 object, a group of objects, or an image.)
 
-  * **Object** - a Blender object.  This could be a mesh, or a curve. 
+  * **Object** - Одиночный объект.  Он должен быть мешем(mesh) или кривой(curve) 
 
-  * **Group** - Objects in a group.  Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create).
+  * **Group** - Группа объединённых объектов.  
+Для объединения объектов в группу выделите их и нажмите хоткей "Ctrl+G" .  
+После чего введите в соответствующем поле название группы.
+(Group will be the name of the first group you create(what??)).
 
-  * **Image** - Open an image that will be used as a height/depth map.
+  * **Image** - Создание NC программы из карты высот заданной с помщью файла рисунка.
 
-* **Object** - the blender object that will be used in the CAM operation. Select the object from a drop down list. Write it's name in the field, it should auto-complete and give a list of objects to select from. 
-**NOTE:** if you change the objects name later on then you must also change it here.  The field will turn red if the object can not be found.
+* **Object** - the blender object that will be used in the CAM operation. Select the object from a drop down list. Write it's name in the field, it should auto-complete and give a list of objects to select from.  
+**Внимание:** В случае если объект с соотвествующим именем не найде поле становится красного цвета.   
+**Внимание:** В случае редактирования объекта он должен быть выбран повтоно.  
 ___
 
 
 ## Сообщения и информация о вычесленных траекториях
 ![Cam Info & warnings](https://cloud.githubusercontent.com/assets/648108/11920728/0c714c8c-a74d-11e5-9e35-8bbf67ccbc1a.png)
 
-This panel will show any trouble found during the computation, estimated operation time, and chipload data
+На этой панели отображается информация о траектории и найденных ошибках.
 
 ___
 
