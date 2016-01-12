@@ -21,24 +21,35 @@ ___
 
 
 ## Начало работы с BlenderCAM
-All of the CAM panels are found in the Render Data settings.
-* To put blender into CAM mode do the following. The Blendercam add-on must be enabled already. See [Enable Blendercam add-on](https://github.com/vilemnovak/blendercam/wiki/Using-Blendercam-from-github#enable-blendercam-add-on)
-       
-![CAM mode](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)
-  * **1** - select **Blender CAM** as the render engine 
-![engine select](https://cloud.githubusercontent.com/assets/648108/12068843/657a5bd6-afed-11e5-9222-f6064fa241d6.png)
-  * **2** - select the **Properties** editor
-  * **3** - select the **Render** data in order to see the CAM panels
 
+Работа с BlenderCAM осуществляются через настройки режима рендеринга.  
+Для начала работы надо выполнить следующие действия:  
+  * **0** - Установите и активируйте BlenderCAM в списке аддонов Blender'a.  
+Подробную инструкцию по подключению BlenderCAM можно просмотреть здесь:  
+["Enable Blendercam add-on"](https://github.com/vilemnovak/blendercam/wiki/Using-Blendercam-from-github#enable-blendercam-add-on)  
+       
+
+  * **1** - Выберете **Blender CAM** в качестве рендерного движка   
+![engine select](https://cloud.githubusercontent.com/assets/648108/12068843/657a5bd6-afed-11e5-9222-f6064fa241d6.png)
+  * **2** - Выберите режим редактирования настроек ("**Properties**")
+  * **3** - Интерфейс BlenderCAM доступен через секцию настроек рендера ("**Render**")  
+                       ![CAM mode](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)  
 ___
 
 ## Траектории и файлы
 ![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
-* **Calculate path** - This calculates the operation which is currently selected in the cam operations list. The Button will stay selected until the calculation is completed.
+* **Calculate path** - Вычисление выделенных в списке "CAM operation" траекторий,  
+при этом кнопка до окончания вычислений интерфейс Blender'a блокируется, а сама кнопка остаётся в "залипшем" состоянии.  
 
-* **Calculate path in background** - It is important to save your file before using this function. It calculates the path, while you can continue working on setting up other operations.
+* **Calculate path in background** - Эта функция делает тоже, что и предыдущая, при этом во время вычислений вы можете продолжать работу.  
+**Перед её использованием необходимо сделать ** не сосовсем ясно что:  
+** Сам проект блендера?  
+** Указать и сохранить путь к файлу с NC программой?  
 
-* **Simulate operation** - Works for 3 axis operations, but not for all. It creates a new object which shows the simulation - the subdivision of the object can be increased, and the resolution of the simulation also depends on simulation sampling raster detail, which is in the optimization panel
+* **Simulate operation** - В данный момент кнопка работает только для станков с тремя линейными координатами. 
+При её нажатий производится вычисление имитации обработки материала текущей(ми??) траекторией(ями??).
+При этом точность и подробность имитации зависит от параметров указанных в панели оптимизации ("**CAM Optimisation**??").
+It creates a new object which shows the simulation - the subdivision of the object can be increased, and the resolution of the simulation also depends on simulation sampling raster detail, which is in the optimization panel
 
 * **Operation name** - Select this field to change the name of the currently selected operation.
 
