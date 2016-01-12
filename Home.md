@@ -1,3 +1,8 @@
+#Preambula
+
+The page is a free translation of the original page of the BlenderCAM project
+https://github.com/vilemnovak/blendercam/wiki/Blendercam-Panel-Descriptions
+
 # BlenderCAM Panel Descriptions
 
 * [Начало работы с BlenderCAM](#Начало-работы-с-blendercam)
