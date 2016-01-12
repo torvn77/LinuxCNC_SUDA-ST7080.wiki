@@ -88,37 +88,45 @@ ___
 
 
 ## Выбор типа траектории
-* ![Strategy](https://cloud.githubusercontent.com/assets/648108/12069413/f13c87e6-b003-11e5-83a5-689f63d06b59.png)**Strategy** sets one of the strategies.
-  * ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg) **Parallel** Parallel paths at any angle
-  * ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) **Pocket**
-  * ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg) **Profile(Cutout)** cutout a silhouete using optional offset.
-  * ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) **Drill** this detects circles or squares in any 2d curve and converts these into drill operation.
+* ![Strategy](https://cloud.githubusercontent.com/assets/648108/12069413/f13c87e6-b003-11e5-83a5-689f63d06b59.png)**Strategy** выбор стратегии для построения траектории.
+  * ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg) **Parallel** стратегия паралельных путей, пути могут быть повёрнуты на общий угол.
+  * ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) **Pocket** Стратегия выборки "кармана" ??.
+  * ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg) **Profile(Cutout)** Обход кривой на заданном расстоянии.
+  * ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) **Drill** Сверление отверстий вдоль кривой.  
+(this detects circles or squares in any 2d curve and converts these into drill operation)
   * ![cross](https://cloud.githubusercontent.com/assets/648108/12060346/09352832-af44-11e5-883d-bc7b794624bf.jpg) **Cross** 
   * ![block](https://cloud.githubusercontent.com/assets/648108/12060348/0cd83dbc-af44-11e5-8415-78e6e8a541df.jpg) **Block**
-  * ![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Spiral** best suited for coins or other circular objects
-  * ![circles](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Circles** best suited for coins or other circular objects
+  * ![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Spiral** Данная стратегия обходит объект по серпантину.
+  * ![circles](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Circles** Данная стратегия обходит по спирали заданное кривой(патчем) пространство(действительно так??). 
   * ![outline fill](https://cloud.githubusercontent.com/assets/648108/12060352/16c70fba-af44-11e5-862a-f16db406ffa6.jpg) **Outline Fill**
-  * ![carve](https://cloud.githubusercontent.com/assets/648108/12060353/19527cf6-af44-11e5-9de1-27cf1c98a90a.jpg) **Carve** projects any 2d curve on 3d surface
+  * ![carve](https://cloud.githubusercontent.com/assets/648108/12060353/19527cf6-af44-11e5-9de1-27cf1c98a90a.jpg) **Carve** Гравировка вектора V-гравёром на произвольной 3D поверхности
 
-* **Experimental Strategies**
+* **Стратегии находящиеся в разработке на момент 12.01.2015 **
   * **Projected Curve**
-  * **Medial axis** For engraving various width shapes with a single stroke.  Works great for lettering, calligraphy and chip carving.  Use a v-bit, ball, or round nose cutter.
+  * **Medial axis** стратегия гравировки по средней линии. 
+Работает отлично подходит для письма, каллиграфии и обломок резьбы. 
+Работает с V-гравёром, концевой фрезой с сферическим концом или бором.  
+(For engraving various width shapes with a single stroke.  
+Works great for lettering, calligraphy and chip carving.  
+Use a v-bit, ball, or round nose cutter.)
   * **Crazy Path**
   * **Pencil**
   * **Curve to Path**
-  * ![waterline](https://cloud.githubusercontent.com/assets/648108/12060351/1316d53a-af44-11e5-8158-31c349a7a265.jpg) **Waterline** constant z paths.
+  * ![waterline](https://cloud.githubusercontent.com/assets/648108/12060351/1316d53a-af44-11e5-8158-31c349a7a265.jpg) **Waterline** постоянной высоты (constant z paths).
 
-various strategies will combine these parameters:
+Назначения параметров используемых в различных стратегиях:
   * **distance between toolpaths** - also called stepover in other applications
   * **distance along toolpaths** - how dense will be the operation path. This can influence accuracy of the machining.
   * **angle of paths** - this rotates the parallel and cross strategies by the specified amount. Note that e.g. rotating by 90 changes the basic axis from X to Y
   * **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material, and want also to save the cutter. If you set up to climb movement, it goes with climb into material, then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface. Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths If you don't know what this all means, don't use this function.
   * **Skin** - usefull for roughing, leaves a layer on the surface for finishing
   * **Inverse milling** - used if you want to mill a form directly from positive of the object. Does not work in exact mode. only works for 3 axis strategies.
-  * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside
-  * **Carve depth** - decides how deep below the surface will go the carve operation
+  * **Direction** - В (block) или (spiral) стратегиях резка от внешней границы к центру или от центра к внешней границе. 
+  * **Carve depth** - Глубина резки за проход.
 Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
-  * **Use bridges** - for cutout operation, places automatically bridges by the rules set by options that will appear after this is enabled: width, height, minimum per curve, distance.
+  * **Use bridges** - стратегия вырезки объекта из материала.  
+Добавляет мостики в соответсвии с настройками секции, которая появляется после выбора этой стратегии.
+параметры доступные в открывшейся секции: ширина(width), высота(height), ?? (minimum per curve), ??(distance).
 
 ___
 
@@ -126,31 +134,50 @@ ___
 ## Настройки траектории
 ![Cam Optimization](https://cloud.githubusercontent.com/assets/648108/11921370/2e80619e-a75e-11e5-9469-4ba8de9ef775.png)
 
-This panel is crucial for performance of blenderCAM.
+**Внимание!** Настройки этой панели оказывают большое влияние на время, требуемое для произведения вычислений.
 
-* **Reduce path points** - reduces number of commands in the operation, so the resulting gcode is shorter and can run smoother on the machine
-  * **Reduction threshold in um** - points with smaller distance (in micrometers) to the path direction will be reduced
+* **Reduce path points** - 
+gcode
+
+уменьшает число команд в эксплуатации, поэтому полученный уп короче и может работать гладко на машине  
+(reduces number of commands in the operation, so the resulting gcode is shorter and can run smoother on the machine)
+  * **Reduction threshold in um** - Замена нескольких сегметов одним если их суммарный размер или получаемое отклонение будет меньше указанного (в микрометрах)  
+(points with smaller distance (in micrometers) to the path direction will be reduced)
 
 * **Use exact mode** - exact mode is related to the strategies that are fully 3d - parallel, cross, block, spiral, circles, waterline, outlinefill, carve. It's a very important setting.
 
-  * **Non exact mode:** In non-exact mode, an image is used to estimate the cutter offsets, and the Sampling raster detail is used to estimate the resolution of the image. Non exact mode is good for high poly meshes, several milions of polygons shouldn't be problem for it, but the sampling raster detail setting is crucial then. Memory overflow can happen if you use e.g. default blender cube that you have by startup, since the cube is 2 meter in size in blender units. For artistic use with high poly meshes, non exact mode is good for most of the cases. 
-  * **Exact mode:** a real collision simulation is used, so the collisions are exact. But the speed goes down with increasing number of polygons. It is recommended in these situations: Your model is too big for the non exact mode, you need high precision, your model doesn't have too many faces.
+  * **Non exact mode:** В не-точном режиме, изображение будет использоваться для оценки смещения резца, и дискретизации растра деталь используется для оценки разрешения изображения. Для точного режим хорош для высокополигональных моделек, несколько миллионов полигонов не должно быть проблемой для него, но дискретизации растра деталь параметр имеет решающее значение тогда. Переполнение памяти может произойти, если вы используете например Blender по умолчанию куб, что у вас есть стартап, поскольку куб-это 2 метра в размер в блендер единиц. Для художественного использования высокополигональных моделек, номера для точных режим подходит для большинства случаев.
+  
+(In non-exact mode, an image is used to estimate the cutter offsets, and the Sampling raster detail is used to estimate the resolution of the image. Non exact mode is good for high poly meshes, several milions of polygons shouldn't be problem for it, but the sampling raster detail setting is crucial then. Memory overflow can happen if you use e.g. default blender cube that you have by startup, since the cube is 2 meter in size in blender units. For artistic use with high poly meshes, non exact mode is good for most of the cases. 
+  
+  * **Exact mode:**  реальное столкновение моделирование используется, поэтому столкновений являются точными. Но скорость понижается с увеличением числа полигонов. Рекомендуется в таких ситуациях: Ваша модель слишком большая для номера для точной режиме, вам нужна высокая точность, ваша модель не имеет слишком много граней. 
+  
+(a real collision simulation is used, so the collisions are exact. But the speed goes down with increasing number of polygons. It is recommended in these situations: Your model is too big for the non exact mode, you need high precision, your model doesn't have too many faces.)
 
-* **Sampling raster detail** - this parameter is crucial for memory use and mainly speed of blender CAM. In non-exact mode, blenderCAM uses an image to compute the cutter offset positions. If the raster detail is 0.1mm, then a 10x10 cm object will use a 1000x1000 image. If the object size would be 1m, the image would be 10000 x 10000 pixels, which will probably fill the memory of your computer. Check your object size before computing operations.
+* **Sampling raster detail** - 
+
+этот параметр имеет решающее значение для памяти и использовать в основном скорость блендер кулачок. В не-точном режиме, blenderCAM использует изображения, чтобы вычислить смещение резца позиции. Если растр деталь составляет 0,1 мм, то 10х10 см объект будет использовать изображения 1000х1000. Если размер объекта будет 1м, изображение будет 10000 х 10000 пикселей, который, вероятно, заполнять память вашего компьютера. Проверьте Ваш размер объекта перед вычислительных операций.
+Моделирование выборки растра деталь - как же дискретизации растра деталь, но только для моделирования
+Деталь из кругов используются для смещения Кривой - именно то, что он говорит  
+  
+(this parameter is crucial for memory use and mainly speed of blender CAM. In non-exact mode, blenderCAM uses an image to compute the cutter offset positions. If the raster detail is 0.1mm, then a 10x10 cm object will use a 1000x1000 image. If the object size would be 1m, the image would be 10000 x 10000 pixels, which will probably fill the memory of your computer. Check your object size before computing operations.
 Simulation sampling raster detail - same as sampling raster detail, but only for simulation
-Detail of circles used for curve offsets - exactly what it says
+Detail of circles used for curve offsets - exactly what it says)
 
 ___
 
 
 ## CAM operation area panel
 ![CAM Operation Area](https://cloud.githubusercontent.com/assets/648108/11921390/a79d882c-a75e-11e5-8af2-4c122b82cfcc.png)
-* **Use layers** - sets up layers for roughing. 
-* **Step down** - specifies thickness of the layers for roughing
-* **Ambient** - how much space surrounding the object will be used for the milling
-  * **all** - a rectangular area will be used
-  * **around** - object silhouette will be used, with a radius specified by Ambient radius
-* **Depth from object** - takes object depth and sets up the total depth of the operation from it. Otherwise, you can use Operation depth to do the same manually.
+* **Use layers** - Послойное удаление материала.
+* **Step down** - толщина слоя
+* **Ambient** - Форма зоны обработки(??) (how much space surrounding the object will be used for the milling)
+  * **all** - Использование прямоугольной границы обработки материала
+  * **around** - Зона обработки повторяет форму объекта снекоторым отступом(Ambient radius).
+object silhouette will be used, with a radius specified by Ambient radius
+* **Depth from object** - Максимальнная глубина выборки материала.
+(takes object depth and sets up the total depth of the operation from it. 
+Otherwise, you can use Operation depth to do the same manually.)
 
 ___
 
