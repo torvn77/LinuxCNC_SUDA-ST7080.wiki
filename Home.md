@@ -1,17 +1,17 @@
 # Blendercam Panel Descriptions
 
-* [Enter CAM mode](#enter-cam-mode)
-* [CAM operations](#cam-operations-panel)
-* [CAM info and Warnings](#cam-info-and-warnings-panel)
-* [CAM operation setup](#cam-operation-setup-panel)
-* [CAM optimisation](#cam-optimisation-panel)
+* [Начало работы с CAM расширением](#enter-cam-mode)
+* [Траектории и файлы](#cam-operations-panel)
+* [Сообщения и информация о вычесленных траекториях](#cam-info-and-warnings-panel)
+* [Выбор типа траектории](#cam-operation-setup-panel)
+* [Настройки траекторий](#cam-optimisation-panel)
 * [CAM operation area](#cam-operation-area-panel)
-* [CAM material size and position](#cam-material-size-and-position-panel)
-* [CAM movement](#cam-movement-panel)
-* [CAM feedrate](#cam-feedrate-panel)
-* [CAM cutter](#cam-cutter-panel)
-* [CAM machine](#cam-machine-panel)
-* [CAM chains](#cam-chains-panel)
+* [Размеры и позиционирование материала, Размеры рабочего пространства](#cam-material-size-and-position-panel)
+* [Настройки входа и выхода из траектории](#cam-movement-panel)
+* [Настройки врезания и подачи](#cam-feedrate-panel)
+* [Параметры инструмента](#cam-cutter-panel)
+* [Выбор и настройка параметров станка](#cam-machine-panel)
+* [Объединение траекторий](#cam-chains-panel)
 
 ___
 
