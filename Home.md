@@ -1,12 +1,12 @@
 # BlenderCAM Panel Descriptions
 
-* [Начало работы с BlenderCAM](#Начало-работы-с-BlenderCAM)
+* [Начало работы с BlenderCAM](#Начало-работы-с-blendercam)
 * [Траектории и файлы](#cam-operations-panel)
 * [Сообщения и информация о вычесленных траекториях](#cam-info-and-warnings-panel)
 * [Выбор типа траектории](#cam-operation-setup-panel)
-* [Настройки траекторий](#cam-optimisation-panel)
+* [Настройки траектории](#cam-optimisation-panel)
 * [CAM operation area](#cam-operation-area-panel)
-* [Размеры и позиционирование материала, Размеры рабочего пространства](#cam-material-size-and-position-panel)
+* [Позиционирование модели и ограничение рабочего пространства](#cam-material-size-and-position-panel)
 * [Настройки входа и выхода из траектории](#cam-movement-panel)
 * [Настройки врезания и подачи](#cam-feedrate-panel)
 * [Параметры инструмента](#cam-cutter-panel)
@@ -16,7 +16,7 @@
 ___
 
 
-## Начало работы с CAM расширением 
+## Начало работы с BlenderCAM
 All of the CAM panels are found in the Render Data settings.
 * To put blender into CAM mode do the following. The Blendercam add-on must be enabled already. See [Enable Blendercam add-on](Using-Blendercam-from-github#enable-blendercam-add-on)
        
@@ -28,7 +28,7 @@ All of the CAM panels are found in the Render Data settings.
 
 ___
 
-## CAM operations Panel
+## Траектории и файлы
 ![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
 * **Calculate path** - This calculates the operation which is currently selected in the cam operations list. The Button will stay selected until the calculation is completed.
 
@@ -55,7 +55,7 @@ ___
 ___
 
 
-## CAM info and Warnings Panel
+## Сообщения и информация о вычесленных траекториях
 ![Cam Info & warnings](https://cloud.githubusercontent.com/assets/648108/11920728/0c714c8c-a74d-11e5-9e35-8bbf67ccbc1a.png)
 
 This panel will show any trouble found during the computation, estimated operation time, and chipload data
@@ -63,7 +63,7 @@ This panel will show any trouble found during the computation, estimated operati
 ___
 
 
-## CAM operation setup Panel
+## Выбор типа траектории
 * ![Strategy](https://cloud.githubusercontent.com/assets/648108/12069413/f13c87e6-b003-11e5-83a5-689f63d06b59.png)**Strategy** sets one of the strategies.
   * ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg) **Parallel** Parallel paths at any angle
   * ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) **Pocket**
@@ -99,7 +99,7 @@ Dont merge outlines when cutting - for cutout strategy. Does never merge outline
 ___
 
 
-## CAM optimisation Panel
+## Настройки траектории
 ![Cam Optimization](https://cloud.githubusercontent.com/assets/648108/11921370/2e80619e-a75e-11e5-9469-4ba8de9ef775.png)
 
 This panel is crucial for performance of blenderCAM.
@@ -131,7 +131,7 @@ ___
 ___
 
 
-## CAM material size and position panel
+## Позиционирование модели и ограничение рабочего пространства
 ![CAM material size and position](https://cloud.githubusercontent.com/assets/648108/11922410/063c73ee-a76d-11e5-8869-10e85288cfb5.png)
 ![CAM material size and position in 3D](https://cloud.githubusercontent.com/assets/648108/11922414/0b81bf30-a76d-11e5-97dc-52c7af356cf3.png)
 * **Estimate from model** - will assume the workpiece/material has the same size as the model, with radius around the model.
@@ -141,7 +141,7 @@ If not enabled then the Material origin and Material size are used in case when 
 ___
 
 
-## CAM movement panel
+## Настройки входа и выхода из траектории
 ![CAM Movement](https://cloud.githubusercontent.com/assets/648108/11921571/e58cfbba-a761-11e5-8a9b-b316f48cd678.png)
 
 * **Movement type** - is supported only for some of the strategies, sets up how the cutter moves into the material
@@ -159,7 +159,7 @@ ___
 ___
 
 
-## CAM feedrate panel
+## Настройки врезания и подачи
 ![CAM feedrate](https://cloud.githubusercontent.com/assets/648108/11921794/1fc1b318-a765-11e5-873b-8ded908201dc.png)
 
 * **feedrate/minute** - How much will the machine travel in 1 minute
@@ -171,7 +171,7 @@ ___
 ___
 
 
-## CAM cutter panel
+## Параметры инструмента
 ![CAM cutter](https://cloud.githubusercontent.com/assets/648108/11921826/9261d466-a765-11e5-9f38-0b9d3629aff5.png)
 
 * **Tool number** - this parameter is exported with toolchange command
@@ -192,7 +192,7 @@ ___
 ___
 
 
-## CAM machine panel
+## Выбор и настройка параметров станка
 ![Cam machine](https://cloud.githubusercontent.com/assets/648108/11923628/b834aee0-a77c-11e5-9796-db13660286d5.png)
 
 This panel sets up your machine and the settings are common in the whole file.
@@ -206,6 +206,6 @@ You can also set up your machine and then save your default file with Ctrl+U com
 ___
 
 
-## CAM chains panel
+## Объединение траекторий
 this enables you to chain operations. It is usefull for simulating more operations, or exporting a chain of operations, if you have automatic toolchanger or use the same tool for several operations. 
 
