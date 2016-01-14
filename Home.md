@@ -173,7 +173,7 @@ ___
 * **Step down** - толщина слоя
 * **Ambient** - Форма зоны обработки(??) (how much space surrounding the object will be used for the milling)
   * **all** - Использование прямоугольной границы обработки материала
-  * **around** - Зона обработки повторяет форму объекта снекоторым отступом(Ambient radius).
+  * **around** - Зона обработки повторяет форму объекта с некоторым отступом(Ambient radius).
 object silhouette will be used, with a radius specified by Ambient radius
 * **Depth from object** - Максимальнная глубина выборки материала.
 (takes object depth and sets up the total depth of the operation from it. 
@@ -187,7 +187,7 @@ ___
 ![CAM material size and position in 3D](https://cloud.githubusercontent.com/assets/648108/11922414/0b81bf30-a76d-11e5-97dc-52c7af356cf3.png)
 * **Estimate from model** - will assume the workpiece/material has the same size as the model, with radius around the model.
 If not enabled then the Material origin and Material size are used in case when the material/workpiece is not the same as the model.  The 3D view will show the machine work area with a hashed outline and the material size and position will be a lighter grey.  The material object is not selectable in the 3D view but can be selected in the Outliner and has the name CAM_material.
-* **Position object** - this will move the object to positive X and Y and negative Z so that it is fully in the work area and closest to the origin.
+* **Position object** - Перемещение объекта в начало координат так, что бы он находился в положительной части осей X и У и отрицательной части оси Z.
 
 ___
 
@@ -195,10 +195,12 @@ ___
 ## Настройки входа и выхода из траектории
 ![CAM Movement](https://cloud.githubusercontent.com/assets/648108/11921571/e58cfbba-a761-11e5-8a9b-b316f48cd678.png)
 
-* **Movement type** - is supported only for some of the strategies, sets up how the cutter moves into the material
-  * **Meander/ZigZag** - sometimes also called ZigZag , this means you don't care which direction the cutter goes into the material. 
-  * **Climb/Down Milling** - the default movement, and mostly used when doing CNC machining if the machine has no or very little backlash. The cutter rotates with the direction of the feed. It can produce a better finish, less stress on the bit, and less power required. If the machine has backlash then Conventional milling is a better choice.
-  * **Conventional/Up milling** - The cutter rotates against the direction of the feed.  If the machine has backlash that can not be compensated for then this is the better choice.  Some woods cut better with this method but grain direction also has to be considered.
+* **Movement type** - список способов врезания в материал, поддерживается только для некоторых стратегий.
+  * **Meander/ZigZag** - врезание зигзагом, при этом используется как попутное, так и встречное врезание направление резки материала.
+  * **Climb/Down Milling** - Этот способ используется по умолчанию (Defaults), и использует попутное фрезерование, благодаря чему повышается качество обработки, уменьшаются нагрузки на инструмент и требуемая мощность шпинделя.
+Этот способ используется если станок не имеет люфта или он очень маленький.
+(and mostly used when doing CNC machining if the machine has no or very little backlash.)
+  * **Conventional/Up milling** -  При этом в случае фрезеровки дерева надо учитывать направление волокон.
 * **Spindle rotation** - this parameter is not exported, but it is used when setting up the movement type, because with the spindle rotating CCW, all operations go in opposite direction.
 * **Free movement height** - how high will the cutter travel when moving between toolpaths.  Keep it as low as possible to reduce total cutting time.  The Z axis usually has the slowest rapid rates compared to the other two axis X and Y.
 * **First down** - for cutout strategy. If on, the paths are cut one by one to the full depth(all layers), otherwise first all the silhouettes are cut on layer 1, then 2....
