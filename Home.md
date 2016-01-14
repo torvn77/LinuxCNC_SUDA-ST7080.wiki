@@ -36,15 +36,17 @@ ___
                        ![CAM mode](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)  
 ___
 
-## Траектории и файлы
+## Траектории и файлы 
+(Секция "CAM operation" )
 ![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
+* **Operation preset** Надо полагать это готовые типовые шаблоны операций, лучше ими не пользоваться, а набивать свои собственные.
 * **Calculate path** - Вычисление выделенных в списке "CAM operation" траекторий,  
 при этом кнопка до окончания вычислений интерфейс Blender'a блокируется, а сама кнопка остаётся в "залипшем" состоянии.  
 
 * **Calculate path in background** - Эта функция делает тоже, что и предыдущая, при этом во время вычислений вы можете продолжать работу.  
-**Перед её использованием необходимо сделать ** не сосовсем ясно что:  
-** Сам проект блендера?  
-** Указать и сохранить путь к файлу с NC программой?  
+Перед её использованием необходимо сделать ** не сосовсем ясно что:  
+Сам проект блендера?  
+Указать и сохранить путь к файлу с NC программой?  
 
 * **Simulate operation** - В данный момент кнопка работает только для станков с тремя линейными координатами. 
 При её нажатий производится вычисление имитации обработки материала текущей(ми??) траекторией(ями??).
@@ -61,7 +63,8 @@ ___
 * **Auto export** - опция автоматического сохрания файла с NC программой после вычисления (траекторий??)  
 в папке сохранёния *.blend файла или проекта.
 
-* **Source of data** - Это может быть как 1 объект, группу объектов или изображения.  
+* **Source of data** - Способ выбора образующих фрезеруемую модель объектов.
+Это может быть как 1 объект, группу объектов или изображения.  
 (This can be either 1 object, a group of objects, or an image.)
 
   * **Object** - Одиночный объект.  Он должен быть мешем(mesh) или кривой(curve) 
@@ -73,16 +76,28 @@ ___
 
   * **Image** - Создание NC программы из карты высот заданной с помщью файла рисунка.
 
-* **Object** - the blender object that will be used in the CAM operation. Select the object from a drop down list. Write it's name in the field, it should auto-complete and give a list of objects to select from.  
+* **Object** - Вподающий список с именами групп или одиночных объектов по которым будет строится УП. 
+the blender object that will be used in the CAM operation. Select the object from a drop down list. Write it's name in the field, it should auto-complete and give a list of objects to select from.  
 **Внимание:** В случае если объект с соотвествующим именем не найде поле становится красного цвета.   
 **Внимание:** В случае редактирования объекта он должен быть выбран повтоно.  
 ___
 
 
 ## Сообщения и информация о вычесленных траекториях
+(Секция CAM info & warning) 
 ![Cam Info & warnings](https://cloud.githubusercontent.com/assets/648108/11920728/0c714c8c-a74d-11e5-9e35-8bbf67ccbc1a.png)
 
 На этой панели отображается информация о траектории и найденных ошибках.
+___
+
+
+## Позиционирование модели и ограничение рабочего пространства
+(Секция CAM Material size and position)
+![CAM material size and position](https://cloud.githubusercontent.com/assets/648108/11922410/063c73ee-a76d-11e5-8869-10e85288cfb5.png)
+![CAM material size and position in 3D](https://cloud.githubusercontent.com/assets/648108/11922414/0b81bf30-a76d-11e5-97dc-52c7af356cf3.png)
+* **Estimate from model** - will assume the workpiece/material has the same size as the model, with radius around the model.
+If not enabled then the Material origin and Material size are used in case when the material/workpiece is not the same as the model.  The 3D view will show the machine work area with a hashed outline and the material size and position will be a lighter grey.  The material object is not selectable in the 3D view but can be selected in the Outliner and has the name CAM_material.
+* **Position object** - Перемещение объекта в начало координат так, что бы он находился в положительной части осей X и У и отрицательной части оси Z.
 
 ___
 
@@ -179,15 +194,6 @@ object silhouette will be used, with a radius specified by Ambient radius
 (takes object depth and sets up the total depth of the operation from it. 
 Otherwise, you can use Operation depth to do the same manually.)
 
-___
-
-
-## Позиционирование модели и ограничение рабочего пространства
-![CAM material size and position](https://cloud.githubusercontent.com/assets/648108/11922410/063c73ee-a76d-11e5-8869-10e85288cfb5.png)
-![CAM material size and position in 3D](https://cloud.githubusercontent.com/assets/648108/11922414/0b81bf30-a76d-11e5-97dc-52c7af356cf3.png)
-* **Estimate from model** - will assume the workpiece/material has the same size as the model, with radius around the model.
-If not enabled then the Material origin and Material size are used in case when the material/workpiece is not the same as the model.  The 3D view will show the machine work area with a hashed outline and the material size and position will be a lighter grey.  The material object is not selectable in the 3D view but can be selected in the Outliner and has the name CAM_material.
-* **Position object** - Перемещение объекта в начало координат так, что бы он находился в положительной части осей X и У и отрицательной части оси Z.
 
 ___
 
@@ -243,7 +249,8 @@ ___
   * Custom - experimental ![custom cutter](https://cloud.githubusercontent.com/assets/648108/12069460/49848996-b007-11e5-8e88-9566915dbcb4.png)
     * Cutter object - a 3D object of your choice available in the drop down list.
 
-* **Cutter diameter** - The exact diameter of the cutting tool.  This is used for calculating tool paths.  For a v-bit its the maximum diameter of the bit.
+* **Cutter diameter** - The exact diameter of the cutting tool.  
+This is used for calculating tool paths.  For a v-bit its the maximum diameter of the bit.
 * **Cutter flutes** - this parameter is used only for chipload computation.
 * **Tool description** - A description of the tool.  Currently this is not used for anything.  
 
@@ -255,16 +262,26 @@ ___
 ![Cam machine](https://cloud.githubusercontent.com/assets/648108/11923628/b834aee0-a77c-11e5-9796-db13660286d5.png)
 
 This panel sets up your machine and the settings are common in the whole file.
-You can also set up your machine and then save your default file with Ctrl+U command. This way you will always start with the settings you need.
+You can also set up your machine and then save your default file with Ctrl+U command. 
+This way you will always start with the settings you need.
 
-* **Post processor** - this defines the formating of the output file. If you machine is not in the list, you can try the Iso code, which is standardised g-code
-* **Unit system** - Metric or Imperial
-* **Work area** - if the operation has a larger area than this, you will get a warning in the info panel
-* **Feedrate minimum/maximum** - this will limit your feed speeds set up in the feedrate panel.
-
+* **Post processor** - Постпроцессор, содержащий описание формата NC файла и процедур специфичных для конкретного станка. 
+Если постпроцессора для вашего станка нету или вы не знаете, какой постпроцессор 
+вам подходит то вы может попробовать постпроцессор для вывода в формате ISO, который является стандартизированным вариантом G-code.
+* **Unit system** - Используемые в УП единицы измерения. 
+* **Work area** -Размеры рабочего пространства, в случае если размеры УП их превышают вы получите предупреждение.
+* **Feedrate maximum** - Минимальное количество оборотов шпинделя RPM/min.
+* **Feedrate minimum** - Максимально количество оборотов шпинделя RPM/min.
+* **Spindle start delay** - Задержка после запуска шпинделя на время необходимое для набора им нужного числа оборотов.
+* **Spindlespeed default /min"Скорость шпинделя по умолчанию.  
 ___
 
 
 ## Объединение траекторий
-this enables you to chain operations. It is usefull for simulating more operations, or exporting a chain of operations, if you have automatic toolchanger or use the same tool for several operations. 
-
+Настраивает объединение в один файл нескольких нескольких последовательно выполняемых операций.
+В основном эта опция используется для создания УП для станоков оборудованных автосменой инструмента.
+Но при этом надо учитывать, что при выполнении заданных скриптами автоматизации движении начинающихся 
+в разных частях рабочего пространства возможны наезды на крепления или различные части заготовки.
+Тщательно проверяйте УП перед запуском в машине!
+Ну или как другой вариант оборудуйте станок системой вызова оператора для выполнения операции входа 
+в и выхода из рабочей зоны вручную.
