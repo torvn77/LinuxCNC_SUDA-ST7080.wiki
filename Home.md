@@ -200,11 +200,17 @@ ___
   * **Climb/Down Milling** - Этот способ используется по умолчанию (Defaults), и использует попутное фрезерование, благодаря чему повышается качество обработки, уменьшаются нагрузки на инструмент и требуемая мощность шпинделя.
 Этот способ используется если станок не имеет люфта или он очень маленький.
 (and mostly used when doing CNC machining if the machine has no or very little backlash.)
-  * **Conventional/Up milling** -  При этом в случае фрезеровки дерева надо учитывать направление волокон.
+  * **Conventional/Up milling** -  Врезание обратным фрезерованием.
+Наиболее подходит для случая когда  устанка есть большой некомпесируемый люфт.
+При этом в случае фрезеровки дерева надо учитывать направление волокон, 
+так как инструмет будет создавать отщепляющее усилие..
 * **Spindle rotation** - this parameter is not exported, but it is used when setting up the movement type, because with the spindle rotating CCW, all operations go in opposite direction.
-* **Free movement height** - how high will the cutter travel when moving between toolpaths.  Keep it as low as possible to reduce total cutting time.  The Z axis usually has the slowest rapid rates compared to the other two axis X and Y.
-* **First down** - for cutout strategy. If on, the paths are cut one by one to the full depth(all layers), otherwise first all the silhouettes are cut on layer 1, then 2....
-* **Ramp contour** - for cutout strategy, instead of going layer by layer, it goes down all the way on a ramp.
+* **Free movement height** - Безопасная высота (safe height) для быстрого перемещения между траекториями.
+Может быть несколько ниже, чем безопасная высота как таковая, что позволяет сократить время обработки за счёт меньших временных затрат на подъём и опускание.
+Но при этом надо следить за тем, чтобы крепления заготовки не находились в зоне, в которой могут быть быстрые премещения или чтобы перемещения происходили на большей высоте, чем высота креплений.
+* **First down** - При послойной обработке стратегией "count"?? отключает повторение контуров объекта находящихся ниже обрабатываемого слоя.
+* **Ramp contour** - при послойной обработке стратегией "count", срезает слой наклонным движением.??
+( instead of going layer by layer, it goes down all the way on a ramp.)
 * **Ramp out** - also going out is performed on a ramp, to prevent burning of the finished piece by staying on one place in XY axes.
 * **Stay low if possible** - tries to not lift the cutter when going from 1 path to other, when the paths are closer to each other than the cutter radius, which means no extra material will be cut during this travel move.
 * **Protect vertical** - when the angle of the path is above verticality limit, the move will be made vertical. this way vertical surfaces won't get a slope because of the distance between the path points.
