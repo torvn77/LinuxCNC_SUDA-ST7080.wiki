@@ -48,7 +48,7 @@ ___
   * **0** - Установите и активируйте BlenderCAM в списке аддонов Blender'a.  
 Подробную инструкцию по подключению BlenderCAM можно просмотреть здесь:  
 ["Enable Blendercam add-on"](https://github.com/vilemnovak/blendercam/wiki/Using-Blendercam-from-github#enable-blendercam-add-on)  
-       
+
 
   * **1** - Выберете **Blender CAM** в качестве рендерного движка   
 ![engine select](https://cloud.githubusercontent.com/assets/648108/12068843/657a5bd6-afed-11e5-9222-f6064fa241d6.png)
@@ -174,17 +174,17 @@ It is usefull when milling PCBs, where you don't need exact shape but need to se
 (this detects circles or squares in any 2d curve and converts these into drill operation)  
 ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) 
 ??  
-     * **Holes on** - выпадающий список  
-       * **All points in curve** - ?  
-       * **Middle of all curve parts** - ?  
-       * **Middle of symetric curves** - ?  
+      * **Holes on** - выпадающий список  
+        * **All points in curve** - ?  
+        * **Middle of all curve parts** - ?  
+        * **Middle of symetric curves** - ?  
      * Значение опций **Skin****Use Array** смотрите в конце списка.
   * **Outline Fill**  
 ![outline fill](https://cloud.githubusercontent.com/assets/648108/12060352/16c70fba-af44-11e5-862a-f16db406ffa6.jpg) 
 стратегия паралельных путей, пути могут быть повёрнуты на общий угол.  
-     * **Direction** - выпадающий список
-       * **Outside in** - ?  
-       * **Inside out** - ?  
+     * **Direction** - выпадающий список  
+        * **Outside in** - ?  
+        * **Inside out** - ?  
      * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
 **Skin** **Use Array** смотрите в конце списка.  
   *  **Parallel**  
@@ -206,7 +206,7 @@ It is usefull when milling PCBs, where you don't need exact shape but need to se
 Параметры доступные в открывшейся секции: ширина(width), высота(height), ?? (minimum per curve), ??(distance).  
 ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg)
      * **Cut** - выподающий список  
-       * **On line** - ?
+       * **On line** - ?  
        * **Inside** - ? 
        * **Outside** - ? 
      * **Outlines count `Experemental`** - ?  
@@ -219,15 +219,15 @@ this is enabled: width, height, minimum per curve, distance.)
   * **Pencil** - EXPERIMENTAL!!  
 ??
       * **Pencil threshold**
-     * Значение опций **distance along toolpaths** **Skin** **Use Array** смотрите в конце списка.  
+      * Значение опций **distance along toolpaths** **Skin** **Use Array** смотрите в конце списка.  
   * **Projected Curve** - EXPERIMENTAL!!  
 ??
-     * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
+      * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
 **Skin** **Use Array** смотрите в конце списка.  
   * **Spiral**  
 Данная стратегия обходит объект по серпантину.  
 ![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg)   
-     * **Direction**  Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
+     * **Direction**  Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.  
         * **Outside in** - ? 
         * **Inside out** - ? 
      * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
@@ -257,8 +257,8 @@ Use a v-bit, ball, or round nose cutter.)
      * **angle of paths** - this rotates the parallel and cross strategies by the specified amount.  
 Note that e.g. rotating by 90 changes the basic axis from X to Y
      * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside  
-       * **Inside**  
-       * **Outside**  
+        * **Inside**  
+        * **Outside**  
      * **distance between toolpaths** - also called stepover in other applications  
      * **distance along toolpaths** - how dense will be the operation path. This can influence accuracy of the machining.  
      * **Inverse milling** - used if you want to mill a form directly from positive of the object.  
