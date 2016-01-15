@@ -182,7 +182,7 @@ It is usefull when milling PCBs, where you don't need exact shape but need to se
   * **Outline Fill**  
 ![outline fill](https://cloud.githubusercontent.com/assets/648108/12060352/16c70fba-af44-11e5-862a-f16db406ffa6.jpg) 
 стратегия паралельных путей, пути могут быть повёрнуты на общий угол.  
-     * **Direction** - выпадающий список  
+      * **Direction** - выпадающий список  
         * **Outside in** - ?  
         * **Inside out** - ?  
      * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
@@ -195,20 +195,20 @@ It is usefull when milling PCBs, where you don't need exact shape but need to se
   * **Pocket**  
 Стратегия выборки "кармана" ??.  
 ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg)  
-     * **Start position** - ?  
-       * **Middle** - ?  
-       * **Outside** - ? 
-       * **Inside** - ?   
+      * **Start position** - ?  
+        * **Middle** - ?  
+        * **Outside** - ? 
+        * **Inside** - ?   
      * Значение опций **distance between toolpaths** **Skin** **Use Array** смотрите в конце списка.  
   * **Profile(Cutout)**  
 Обход кривой на заданном расстоянии.  
 Добавляет мостики в соответсвии с настройками секции, которая появляется после выбора этой стратегии.  
 Параметры доступные в открывшейся секции: ширина(width), высота(height), ?? (minimum per curve), ??(distance).  
 ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg)
-     * **Cut** - выподающий список  
-       * **On line** - ?  
-       * **Inside** - ? 
-       * **Outside** - ? 
+      * **Cut** - выподающий список  
+        * **On line** - ?  
+        * **Inside** - ? 
+        * **Outside** - ? 
      * **Outlines count `Experemental`** - ?  
      * **Dont megre outline when cutting**
      * **Use bridges** - Использовать мостики.  
@@ -227,7 +227,7 @@ this is enabled: width, height, minimum per curve, distance.)
   * **Spiral**  
 Данная стратегия обходит объект по серпантину.  
 ![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg)   
-     * **Direction**  Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.  
+      * **Direction**  Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.  
         * **Outside in** - ? 
         * **Inside out** - ? 
      * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
@@ -256,7 +256,7 @@ Use a v-bit, ball, or round nose cutter.)
   * **Общие для различных стратегий параметры:**
      * **angle of paths** - this rotates the parallel and cross strategies by the specified amount.  
 Note that e.g. rotating by 90 changes the basic axis from X to Y
-     * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside  
+      * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside  
         * **Inside**  
         * **Outside**  
      * **distance between toolpaths** - also called stepover in other applications  
