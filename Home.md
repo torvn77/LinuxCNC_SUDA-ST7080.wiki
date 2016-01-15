@@ -142,6 +142,9 @@ ___
 Гравировка вектора V-гравёром на произвольной 3D поверхности  
 ![carve](https://cloud.githubusercontent.com/assets/648108/12060353/19527cf6-af44-11e5-9de1-27cf1c98a90a.jpg) 
      * **Carve depth** - Глубина резки за проход.
+(Decides how deep below the surface will go the carve operation
+Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area!  
+It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.)
      * Значение опций **distance along toolpaths** **Skin** **Use Array** смотрите в конце списка.  
   * **Circles**  
 Данная стратегия обходит по спирали заданное кривой(патчем) пространство(действительно так??). 
@@ -208,7 +211,9 @@ ___
        * **Outside** - ? 
      * **Outlines count `Experemental`** - ?  
      * **Dont megre outline when cutting**
-     * **Use bridges** - стратегия вырезки объекта из материала.  
+     * **Use bridges** - Использовать мостики.  
+(for cutout operation, places automatically bridges by the rules set by options that will appear after  
+this is enabled: width, height, minimum per curve, distance.)
      * **Autogenerate Bridges**
      * Значение опций **Skin** **Use Array** смотрите в конце списка.  
   * **Pencil** - EXPERIMENTAL!!  
@@ -249,18 +254,22 @@ Use a v-bit, ball, or round nose cutter.)
 
 
   * **Общие для различных стратегий параметры:**
-     * **distance along toolpaths** - how dense will be the operation path. This can influence accuracy of the machining.
+     * **angle of paths** - this rotates the parallel and cross strategies by the specified amount.  
+Note that e.g. rotating by 90 changes the basic axis from X to Y
+     * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside  
+       * **Inside**  
+       * **Outside**  
      * **distance between toolpaths** - also called stepover in other applications  
-     * **Inverse milling** - used if you want to mill a form directly from positive of the object.  Does not work in exact mode. only works for 3 axis strategies.  
-     * **Skin** - usefull for roughing, leaves a layer on the surface for finishing 
-     * **Use Array** - ??   
-     * **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material, 
-and want also to save the cutter. If you set up to climb movement, it goes with climb into material, 
-then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface. 
-Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths 
-If you don't know what this all means, don't use this function.
+     * **distance along toolpaths** - how dense will be the operation path. This can influence accuracy of the machining.  
+     * **Inverse milling** - used if you want to mill a form directly from positive of the object.  
+Does not work in exact mode. only works for 3 axis strategies.
+     * **Skin** - usefull for roughing, leaves a layer on the surface for finishing
 
-
+Этой опции ни в одной стратегии нет :* **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material,  
+and want also to save the cutter. If you set up to climb movement, it goes with climb into material,  
+then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface.  
+Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths If  
+you don't know what this all means, don't use this function.
 
 ___
 
