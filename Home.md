@@ -256,15 +256,13 @@ Use a v-bit, ball, or round nose cutter.)
   * **Общие для различных стратегий параметры:**
      * **angle of paths** - this rotates the parallel and cross strategies by the specified amount.  
 Note that e.g. rotating by 90 changes the basic axis from X to Y
-     * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside  
-       * **Inside**  
-       * **Outside**  
-       * **Outside in**
-       * **Inside out**
-       * **Middle**
-       * **On line**
-       * **Outside**
-       * **Inside**
+      * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside  
+        * **Middle**
+        * **On line**
+        * **Inside**  
+        * **Outside**  
+        * **Outside in**
+        * **Inside out**
      * **distance between toolpaths** - also called stepover in other applications  
      * **distance along toolpaths** - how dense will be the operation path. This can influence accuracy of the machining.  
      * **Inverse milling** - used if you want to mill a form directly from positive of the object.  
