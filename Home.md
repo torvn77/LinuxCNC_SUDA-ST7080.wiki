@@ -3,8 +3,9 @@
 The page is a free translation of the original page of the [BlenderCAM project](https://github.com/vilemnovak/blendercam/wiki/Blendercam-Panel-Descriptions)
 
 # BlenderCAM Panel Descriptions
-
 * [Начало работы с BlenderCAM](#Начало-работы-с-blendercam)
+* [Фрезеровка по карте высот заданной в виде файла рисунка (Секция Bas relief)](Фрезеровка-по-карте-высот-заданной-в-виде-файла-рисунка)
+* [(Cекция CAM chains)](Cекция-CAM-chains)
 * [Траектории и файлы](#Траектории-и-файлы)
 * [Сообщения и информация о вычесленных траекториях](#Сообщения-и-информация-о-вычесленных-траекториях)
 * [Выбор типа траектории](#Выбор-типа-траектории)
@@ -19,10 +20,30 @@ The page is a free translation of the original page of the [BlenderCAM project](
 
 ___
 
-
 ## Начало работы с BlenderCAM
 
 Работа с BlenderCAM осуществляются через настройки режима рендеринга.  
+Структура  УП с точки зрения BlenderCAM выглядит как я понимаю так:
+
+* chains
+  * operation
+    * trajectory
+      * G-Code
+    * /tragectory
+    * trajectory
+      * G-Code
+    * /tragectory
+  * /operation
+  * operation
+    * trajectory
+      * G-Code
+    * /tragectory
+    * trajectory
+      * G-Code
+    * /tragectory
+  * /operation
+* /chains
+
 Для начала работы надо выполнить следующие действия:  
   * **0** - Установите и активируйте BlenderCAM в списке аддонов Blender'a.  
 Подробную инструкцию по подключению BlenderCAM можно просмотреть здесь:  
@@ -34,10 +55,18 @@ ___
   * **2** - Выберите режим редактирования настроек ("**Properties**")
   * **3** - Интерфейс BlenderCAM доступен через секцию настроек рендера ("**Render**")  
                        ![CAM mode](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)  
+
 ___
 
-## Траектории и файлы 
-(Секция "CAM operation" )
+## Фрезеровка по карте высот заданной в виде файла рисунка (Секция Bas relief)
+
+___
+
+## Cекция CAM chains (Cекция CAM chains)
+
+___
+
+## Траектории и файлы (Секция "CAM operation" )
 ![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
 * **Operation preset** Надо полагать это готовые типовые шаблоны операций, лучше ими не пользоваться, а набивать свои собственные.
 * **Calculate path** - Вычисление выделенных в списке "CAM operation" траекторий,  
@@ -76,23 +105,24 @@ ___
 
   * **Image** - Создание NC программы из карты высот заданной с помщью файла рисунка.
 
-* **Object** - Вподающий список с именами групп или одиночных объектов по которым будет строится УП. 
-the blender object that will be used in the CAM operation. Select the object from a drop down list. Write it's name in the field, it should auto-complete and give a list of objects to select from.  
+* **Object** - Вподающий список с именами групп или одиночных объектов для выбора 
+объекта или группы по которым будет строится УП. 
+the blender object that will be used in the CAM operation. 
+Select the object from a drop down list. Write it's name in the field, 
+it should auto-complete and give a list of objects to select from.  
 **Внимание:** В случае если объект с соотвествующим именем не найде поле становится красного цвета.   
 **Внимание:** В случае редактирования объекта он должен быть выбран повтоно.  
+
 ___
 
-
-## Сообщения и информация о вычесленных траекториях
-(Секция CAM info & warning) 
+## Сообщения и информация о вычесленных траекториях (Секция CAM info & warning) 
 ![Cam Info & warnings](https://cloud.githubusercontent.com/assets/648108/11920728/0c714c8c-a74d-11e5-9e35-8bbf67ccbc1a.png)
 
 На этой панели отображается информация о траектории и найденных ошибках.
+
 ___
 
-
-## Позиционирование модели и ограничение рабочего пространства
-(Секция CAM Material size and position)
+## Позиционирование модели и ограничение рабочего пространства (Секция CAM Material size and position)
 ![CAM material size and position](https://cloud.githubusercontent.com/assets/648108/11922410/063c73ee-a76d-11e5-8869-10e85288cfb5.png)
 ![CAM material size and position in 3D](https://cloud.githubusercontent.com/assets/648108/11922414/0b81bf30-a76d-11e5-97dc-52c7af356cf3.png)
 * **Estimate from model** - will assume the workpiece/material has the same size as the model, with radius around the model.
@@ -101,52 +131,140 @@ If not enabled then the Material origin and Material size are used in case when 
 
 ___
 
-
-## Выбор типа траектории
-* ![Strategy](https://cloud.githubusercontent.com/assets/648108/12069413/f13c87e6-b003-11e5-83a5-689f63d06b59.png)**Strategy** выбор стратегии для построения траектории.
-  * ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg) **Parallel** стратегия паралельных путей, пути могут быть повёрнуты на общий угол.
-  * ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) **Pocket** Стратегия выборки "кармана" ??.
-  * ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg) **Profile(Cutout)** Обход кривой на заданном расстоянии.
-  * ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) **Drill** Сверление отверстий вдоль кривой.  
-(this detects circles or squares in any 2d curve and converts these into drill operation)
-  * ![cross](https://cloud.githubusercontent.com/assets/648108/12060346/09352832-af44-11e5-883d-bc7b794624bf.jpg) **Cross** 
-  * ![block](https://cloud.githubusercontent.com/assets/648108/12060348/0cd83dbc-af44-11e5-8415-78e6e8a541df.jpg) **Block**
-  * ![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Spiral** Данная стратегия обходит объект по серпантину.
-  * ![circles](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Circles** Данная стратегия обходит по спирали заданное кривой(патчем) пространство(действительно так??). 
-  * ![outline fill](https://cloud.githubusercontent.com/assets/648108/12060352/16c70fba-af44-11e5-862a-f16db406ffa6.jpg) **Outline Fill**
-  * ![carve](https://cloud.githubusercontent.com/assets/648108/12060353/19527cf6-af44-11e5-9de1-27cf1c98a90a.jpg) **Carve** Гравировка вектора V-гравёром на произвольной 3D поверхности
-
-* **Стратегии находящиеся в разработке на момент 12.01.2015 **
-  * **Projected Curve**
-  * **Medial axis** стратегия гравировки по средней линии. 
+## Выбор типа траектории (Секция CAM oiperation setup)
+![Strategy](https://cloud.githubusercontent.com/assets/648108/12069413/f13c87e6-b003-11e5-83a5-689f63d06b59.png)
+* **Strategy** Селектор выбора стратегии траекторий для построения операции.  
+  * **Block**  
+![block](https://cloud.githubusercontent.com/assets/648108/12060348/0cd83dbc-af44-11e5-8415-78e6e8a541df.jpg) 
+     * Значение опций **distance between toolpaths** **distance along toolpaths**  
+**Inverse milling** **Skin** **Use Array** смотрите в конце списка.  
+  * **Carve**  
+Гравировка вектора V-гравёром на произвольной 3D поверхности  
+![carve](https://cloud.githubusercontent.com/assets/648108/12060353/19527cf6-af44-11e5-9de1-27cf1c98a90a.jpg) 
+     * **Carve depth** - Глубина резки за проход.
+     * Значение опций **distance along toolpaths** **Skin** **Use Array** смотрите в конце списка.  
+  * **Circles**  
+Данная стратегия обходит по спирали заданное кривой(патчем) пространство(действительно так??). 
+![circles](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg)  
+     * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
+**Skin** **Use Array** смотрите в конце списка.  
+  * **Crazy Path** - EXPERIMENTAL!!  
+??
+     * **min engagement** - ?  
+     * **optimal engagement** - ?  
+     * **max engagement** - ?  
+     * **max angle** - ?  
+     * **test angle step** - ?  
+     * Значение опций **distance between toolpaths** **distance along toolpaths** 
+**Skin** **Use Array** смотрите в конце списка.  
+  * **Cross**  
+![cross](https://cloud.githubusercontent.com/assets/648108/12060346/09352832-af44-11e5-883d-bc7b794624bf.jpg)  
+     * **angle of paths** - this rotates the parallel and cross strategies by the specified amount. Note that e.g. rotating by 90 changes the basic axis from X to Y
+     * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
+**Skin** **Use Array** смотрите в конце списка.  
+  * **Curve to Path** - EXPERIMENTAL!!  
+??
+     * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
+**Skin****Use Array** смотрите в конце списка.
+  * **Drill**  
+Сверление отверстий вдоль кривой.  
+(this detects circles or squares in any 2d curve and converts these into drill operation)  
+![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) 
+??  
+     * **Holes on** - выпадающий список  
+       * **All points in curve** - ?  
+       * **Middle of all curve parts** - ?  
+       * **Middle of symetric curves** - ?  
+     * Значение опций **Skin****Use Array** смотрите в конце списка.
+  * **Outline Fill**  
+![outline fill](https://cloud.githubusercontent.com/assets/648108/12060352/16c70fba-af44-11e5-862a-f16db406ffa6.jpg) 
+стратегия паралельных путей, пути могут быть повёрнуты на общий угол.  
+     * **Direction** - выпадающий список
+       * **Outside in** - ?  
+       * **Inside out** - ?  
+     * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
+**Skin** **Use Array** смотрите в конце списка.  
+  *  **Parallel**  
+![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg)
+     * **Angle of paths** - ??
+     * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
+**Skin** **Use Array** смотрите в конце списка.  
+  * **Pocket**  
+Стратегия выборки "кармана" ??.  
+![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg)  
+     * **Start position** - ?  
+       * **Middle** - ?  
+       * **Outside** - ? 
+       * **Inside** - ?   
+     * Значение опций **distance between toolpaths** **Skin** **Use Array** смотрите в конце списка.  
+  * **Profile(Cutout)**  
+Обход кривой на заданном расстоянии.  
+Добавляет мостики в соответсвии с настройками секции, которая появляется после выбора этой стратегии.  
+Параметры доступные в открывшейся секции: ширина(width), высота(height), ?? (minimum per curve), ??(distance).  
+![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg)
+     * **Cut** - выподающий список  
+       * **On line** - ?
+       * **Inside** - ? 
+       * **Outside** - ? 
+     * **Outlines count `Experemental`** - ?  
+     * **Dont megre outline when cutting**
+     * **Use bridges** - стратегия вырезки объекта из материала.  
+     * **Autogenerate Bridges**
+     * Значение опций **Skin** **Use Array** смотрите в конце списка.  
+  * **Pencil** - EXPERIMENTAL!!  
+??
+      * **Pencil threshold**
+     * Значение опций **distance along toolpaths** **Skin** **Use Array** смотрите в конце списка.  
+  * **Projected Curve** - EXPERIMENTAL!!  
+??
+     * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
+**Skin** **Use Array** смотрите в конце списка.  
+  * **Spiral**  
+Данная стратегия обходит объект по серпантину.  
+![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg)   
+     * **Direction**  Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
+        * **Outside in** - ? 
+        * **Inside out** - ? 
+     * Значение опций **distance between toolpaths** **distance along toolpaths** **Inverse milling**  
+**Skin** **Use Array** смотрите в конце списка.  
+  * **Medial axis** EXPERIMENTAL!!  
+Стратегия гравировки по средней линии. 
 Работает отлично подходит для письма, каллиграфии и обломок резьбы. 
 Работает с V-гравёром, концевой фрезой с сферическим концом или бором.  
 (For engraving various width shapes with a single stroke.  
 Works great for lettering, calligraphy and chip carving.  
 Use a v-bit, ball, or round nose cutter.)
-  * **Crazy Path**
-  * **Pencil**
-  * **Curve to Path**
-  * ![waterline](https://cloud.githubusercontent.com/assets/648108/12060351/1316d53a-af44-11e5-8158-31c349a7a265.jpg) **Waterline** постоянной высоты (constant z paths).
+       * **Long vector threshold** - ?  
+       * **Fine subdivision** - ?  
+     * Значение опций **Skin** **Use Array** смотрите в конце списка.  
+  * **Waterline**  EXPERIMENTAL!!  
+Постоянной высоты (constant z paths).  
+![waterline]  
+(https://cloud.githubusercontent.com/assets/648108/12060351/1316d53a-af44-11e5-8158-31c349a7a265.jpg)  
 
-Назначения параметров используемых в различных стратегиях:
-  * **distance between toolpaths** - also called stepover in other applications
-  * **distance along toolpaths** - how dense will be the operation path. This can influence accuracy of the machining.
-  * **angle of paths** - this rotates the parallel and cross strategies by the specified amount. Note that e.g. rotating by 90 changes the basic axis from X to Y
-  * **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material, and want also to save the cutter. If you set up to climb movement, it goes with climb into material, then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface. Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths If you don't know what this all means, don't use this function.
-  * **Skin** - usefull for roughing, leaves a layer on the surface for finishing
-  * **Inverse milling** - used if you want to mill a form directly from positive of the object. Does not work in exact mode. only works for 3 axis strategies.
-  * **Direction** - В (block) или (spiral) стратегиях резка от внешней границы к центру или от центра к внешней границе. 
-  * **Carve depth** - Глубина резки за проход.
-Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
-  * **Use bridges** - стратегия вырезки объекта из материала.  
-Добавляет мостики в соответсвии с настройками секции, которая появляется после выбора этой стратегии.
-параметры доступные в открывшейся секции: ширина(width), высота(height), ?? (minimum per curve), ??(distance).
+       * **Distance betwen slices** - ?  
+       * **Fill areas between slices** - ?  
+       * **Project paths** - ?   
+       * Значение опций **Inverse milling** **Skin** **Use Array** смотрите в конце списка. 
+
+
+  * **Общие для различных стратегий параметры:**
+     * **distance along toolpaths** - how dense will be the operation path. This can influence accuracy of the machining.
+     * **distance between toolpaths** - also called stepover in other applications  
+     * **Inverse milling** - used if you want to mill a form directly from positive of the object.  Does not work in exact mode. only works for 3 axis strategies.  
+     * **Skin** - usefull for roughing, leaves a layer on the surface for finishing 
+     * **Use Array** - ??   
+     * **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material, 
+and want also to save the cutter. If you set up to climb movement, it goes with climb into material, 
+then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface. 
+Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths 
+If you don't know what this all means, don't use this function.
+
+
 
 ___
 
-
-## Настройки траектории
+## Настройки траектории (Секция CAM optimisation)
 ![Cam Optimization](https://cloud.githubusercontent.com/assets/648108/11921370/2e80619e-a75e-11e5-9469-4ba8de9ef775.png)
 
 **Внимание!** Настройки этой панели оказывают большое влияние на время, требуемое для произведения вычислений.
@@ -181,7 +299,6 @@ Detail of circles used for curve offsets - exactly what it says)
 
 ___
 
-
 ## CAM operation area panel
 ![CAM Operation Area](https://cloud.githubusercontent.com/assets/648108/11921390/a79d882c-a75e-11e5-8af2-4c122b82cfcc.png)
 * **Use layers** - Послойное удаление материала.
@@ -194,9 +311,7 @@ object silhouette will be used, with a radius specified by Ambient radius
 (takes object depth and sets up the total depth of the operation from it. 
 Otherwise, you can use Operation depth to do the same manually.)
 
-
 ___
-
 
 ## Настройки входа и выхода из траектории
 ![CAM Movement](https://cloud.githubusercontent.com/assets/648108/11921571/e58cfbba-a761-11e5-8a9b-b316f48cd678.png)
@@ -223,7 +338,6 @@ ___
 
 ___
 
-
 ## Настройка врезания и подачи
 ![CAM feedrate](https://cloud.githubusercontent.com/assets/648108/11921794/1fc1b318-a765-11e5-873b-8ded908201dc.png)
 
@@ -232,9 +346,7 @@ ___
 * **Plunge angle** - any angle greater than the plunge angle will activate plunge speed
 * **Spindle rpm** - spindle revolutions per minute
 
-
 ___
-
 
 ## Параметры инструмента
 ![CAM cutter](https://cloud.githubusercontent.com/assets/648108/11921826/9261d466-a765-11e5-9f38-0b9d3629aff5.png)
@@ -257,7 +369,6 @@ This is used for calculating tool paths.  For a v-bit its the maximum diameter o
 
 ___
 
-
 ## Настройка параметров станка
 ![Cam machine](https://cloud.githubusercontent.com/assets/648108/11923628/b834aee0-a77c-11e5-9796-db13660286d5.png)
 
@@ -274,8 +385,8 @@ This way you will always start with the settings you need.
 * **Feedrate minimum** - Максимально количество оборотов шпинделя RPM/min.
 * **Spindle start delay** - Задержка после запуска шпинделя на время необходимое для набора им нужного числа оборотов.
 * **Spindlespeed default /min"Скорость шпинделя по умолчанию.  
-___
 
+___
 
 ## Объединение траекторий
 Настраивает объединение в один файл нескольких нескольких последовательно выполняемых операций.
