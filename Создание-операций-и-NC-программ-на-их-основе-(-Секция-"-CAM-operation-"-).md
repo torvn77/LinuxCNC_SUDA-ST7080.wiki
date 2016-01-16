@@ -1,4 +1,3 @@
-## Траектории и файлы (Секция "CAM operation" )
 ![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
 * **Operation preset** Надо полагать это готовые типовые шаблоны операций, лучше ими не пользоваться, а набивать свои собственные.
 * **Calculate path** - Вычисление выделенных в списке "CAM operation" траекторий,  
