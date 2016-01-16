@@ -1,6 +1,6 @@
 * [Начало работы с BlenderCAM](rus-starting-page)
   * Интефейс BlenderCAM
-    * [Общее описание интерфейса] (rus-interface)
+    * Общее описание интерфейса](rus-interface)
     * [Фрезеровка по карте высот заданной в виде файла рисунка (Секция Bas relief)](rus-sec-bas-relief)
     * [Создание мультиоперационных NC программ](rus-sec-cam-chains)
     * [Создание операций и NC программ на их основе](rus-sec-cam-operation)
