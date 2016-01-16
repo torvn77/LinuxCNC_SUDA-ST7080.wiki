@@ -1,26 +1,6 @@
-Работа с BlenderCAM осуществляются через настройки режима рендеринга.  
-Структура  УП с точки зрения BlenderCAM выглядит как я понимаю так:
 
-* chains
-  * operation
-    * trajectory
-      * G-Code
-    * /tragectory
-    * trajectory
-      * G-Code
-    * /tragectory
-  * /operation
-  * operation
-    * trajectory
-      * G-Code
-    * /tragectory
-    * trajectory
-      * G-Code
-    * /tragectory
-  * /operation
-* /chains
 
-Для начала работы надо выполнить следующие действия:  
+Для установки и активации надо выполнить следующие действия:  
   * **0** - Установите и активируйте BlenderCAM в списке аддонов Blender'a.  
 Подробную инструкцию по подключению BlenderCAM можно просмотреть здесь:  
 ["Enable Blendercam add-on"](https://github.com/vilemnovak/blendercam/wiki/Using-Blendercam-from-github#enable-blendercam-add-on)  
