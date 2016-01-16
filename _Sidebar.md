@@ -25,6 +25,6 @@
     * [Настройка параметров станка]()  
 (**Секция** CAM machine)
     * [pack-curves-on-sheet]()  
-(**Секция** "Pack curves on sheet")
+(**Секция** Pack curves on sheet)
     * [slice-model-to-plywood-sheets]()  
 (**Секция** Slice model to plywood sheets)
