@@ -18,6 +18,6 @@
     * [Настройка параметров станка]()  
 (Секция **cam nachine**)
     * [pack-curves-on-sheet]()  
-(**Секция pack curves on sheet**)
+(**Секция** "Pack curves on sheet")
     * [slice-model-to-plywood-sheets]()  
 (Секция **slice model to plywood sheets**)
