@@ -1,3 +1,4 @@
+#Общие сведения
 Blendercam has a number of curve operators that will modify selected curves to make them better suited to CAM operations. They can be found in the Tool Shelf Panel located on the left of the 3D view editor. The operators create new curves which can then be used in CAM operations.
 
 * [View Tool Shelf](Инструменты-BlenderCAM#view-tool-shelf)
