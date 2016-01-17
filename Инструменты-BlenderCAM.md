@@ -1,12 +1,12 @@
 Blendercam has a number of curve operators that will modify selected curves to make them better suited to CAM operations. They can be found in the Tool Shelf Panel located on the left of the 3D view editor. The operators create new curves which can then be used in CAM operations.
 
-* [View Tool Shelf](#view-tool-shelf)
-* [View Blendercam Tools](#view-blendercam-tools)
-* [Curve Boolean](#curve-boolean)
-* [Intarsion](#intarsion)
-* [Add Overcuts](#add-overcuts)
-* [Silhouette Offset](#silhouette-offset)
-* [C-Remove Doubles](#c-remove-doubles)
+* [View Tool Shelf](Инструменты-BlenderCAM#view-tool-shelf)
+* [View Blendercam Tools](Инструменты-BlenderCAM#view-blendercam-tools)
+* [Curve Boolean](Инструменты-BlenderCAM#curve-boolean)
+* [Intarsion](Инструменты-BlenderCAM#intarsion)
+* [Add Overcuts](Инструменты-BlenderCAM#add-overcuts)
+* [Silhouette Offset](Инструменты-BlenderCAM#silhouette-offset)
+* [C-Remove Doubles](Инструменты-BlenderCAM#c-remove-doubles)
 
 ## View Tool Shelf
 If the Tool Shelf is not visible on the left of the 3D view then use the short cut **T** or use the mouse to left button select the small **+** near the top left border of the 3D view.
