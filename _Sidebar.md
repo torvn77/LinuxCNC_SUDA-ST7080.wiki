@@ -21,7 +21,7 @@
     * [Spiral](Выбор-стратегии-и-настройки-параметров-операции#spiral)  
     * [Medial axis](Выбор-стратегии-и-настройки-параметров-операции#medial-axis)  
     * [Waterline](Выбор-стратегии-и-настройки-параметров-операции#waterline)  
-  * [Инструменты BlenderCAM](Инструменты-blendercam)  
+  * Инструменты BlenderCAM  
     * [Общие сведения](Инструменты-BlenderCAM#Общие-сведения)
     * [View Tool Shelf](Инструменты-BlenderCAM#view-tool-shelf)  
     * [View Blendercam Tools](Инструменты-BlenderCAM#view-blendercam-tools)  
