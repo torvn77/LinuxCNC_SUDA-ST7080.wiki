@@ -14,7 +14,8 @@ Blendercam has a number of curve operators that will modify selected curves to m
 * **0** Open Tool Shelf  
 If the Tool Shelf is not visible on the left of the 3D view then use the short cut **T** or use the mouse to left button select the small **+** near the top left border of the 3D view.  
 ![Tool Shelf view](https://cloud.githubusercontent.com/assets/648108/12375196/8568d218-bc8d-11e5-8729-56c322bc7065.png)  
-* **1** - The 3D view editor must be in object mode.  Select the **Blender CAM** tab to view the **Curve CAM Tools** panel.  
+* **1**  - The 3D view editor must be in object mode.  
+* **1.2** -Select the **Blender CAM** tab to view the **Curve CAM Tools** panel.  
 * **2** - Select the expansion arrow to see the tool buttons available.  
 ![tools](https://cloud.githubusercontent.com/assets/648108/12363662/68444b74-bba0-11e5-8ec9-2aaddbca3ed3.png)  
 ## Curve Boolean  
