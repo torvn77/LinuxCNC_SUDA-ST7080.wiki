@@ -1,4 +1,5 @@
-* [Начало работы с BlenderCAM](home)  
+  * [Оглавление](home)
+  * [Начало работы с BlenderCAM](Начало-работы-с-blendercam)  
   * Интефейс BlenderCAM  
     * [Общее описание интерфейса](rus-interface)  
   (**n**) 
