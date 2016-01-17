@@ -1,7 +1,7 @@
 * [Оглавление](home)  
 * [Установка и начало работы с BlenderCAM](Установка-и-начало-работы-с-blendercam)  
 * [Концептуальное описание BlenderCAM](концептуальное-описание-BlenderCAM)  
-* [Инструменты BlenderCAM](инструменты-blendercam)
+* [Инструменты BlenderCAM](Инструменты-blendercam)
 * Интефейс BlenderCAM  
   * [Общее описание интерфейса](rus-interface)  
     * (**n**) 
