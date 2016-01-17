@@ -1,7 +1,6 @@
 #Общие сведения
 Blendercam has a number of curve operators that will modify selected curves to make them better suited to CAM operations. They can be found in the Tool Shelf Panel located on the left of the 3D view editor. The operators create new curves which can then be used in CAM operations.
 
-* [View Tool Shelf](Инструменты-BlenderCAM#view-tool-shelf)
 * [View Blendercam Tools](Инструменты-BlenderCAM#view-blendercam-tools)
 * [Curve Boolean](Инструменты-BlenderCAM#curve-boolean)
 * [Intarsion](Инструменты-BlenderCAM#intarsion)
@@ -9,18 +8,16 @@ Blendercam has a number of curve operators that will modify selected curves to m
 * [Silhouette Offset](Инструменты-BlenderCAM#silhouette-offset)
 * [C-Remove Doubles](Инструменты-BlenderCAM#c-remove-doubles)
 
-## View Tool Shelf
-If the Tool Shelf is not visible on the left of the 3D view then use the short cut **T** or use the mouse to left button select the small **+** near the top left border of the 3D view.
-
-![Tool Shelf view](https://cloud.githubusercontent.com/assets/648108/12375196/8568d218-bc8d-11e5-8729-56c322bc7065.png) 
+## 
 
 ## View Blendercam Tools
-![tools](https://cloud.githubusercontent.com/assets/648108/12363662/68444b74-bba0-11e5-8ec9-2aaddbca3ed3.png)
-
-* **1** - The 3D view editor must be in object mode.  Select the **Blender CAM** tab to view the **Curve CAM Tools** panel.
-* **2** - Select the expansion arrow to see the tool buttons available.
-
-## Curve Boolean
+* **0** Open Tool Shelf
+If the Tool Shelf is not visible on the left of the 3D view then use the short cut **T** or use the mouse to left button select the small **+** near the top left border of the 3D view.  
+![Tool Shelf view](https://cloud.githubusercontent.com/assets/648108/12375196/8568d218-bc8d-11e5-8729-56c322bc7065.png)  
+* **1** - The 3D view editor must be in object mode.  Select the **Blender CAM** tab to view the **Curve CAM Tools** panel.  
+* **2** - Select the expansion arrow to see the tool buttons available.  
+![tools](https://cloud.githubusercontent.com/assets/648108/12363662/68444b74-bba0-11e5-8ec9-2aaddbca3ed3.png)  
+## Curve Boolean  
 ![Boolean](https://cloud.githubusercontent.com/assets/648108/12375526/ef6a969c-bc9c-11e5-8156-0f5364d8c87f.png)![Boolean difference](https://cloud.githubusercontent.com/assets/648108/12375547/bbb5ee86-bc9d-11e5-90ba-b0b40045cc6c.png)![Boolean Intersect](https://cloud.githubusercontent.com/assets/648108/12375548/be252718-bc9d-11e5-85ea-da4878ff0ef1.png)
 
 Perform a Boolean operation on two or more curves. A new curve is created.  The Boolean operations that can be performed are:
