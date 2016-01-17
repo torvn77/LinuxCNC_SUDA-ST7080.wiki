@@ -7,7 +7,6 @@ The easiest way to install is not to install but tell Blender where to find the 
 * [Настройка  пути к пользовательским сриптам Blender'a](#setup-blender-scripts-alternate-file-path)
 * [Активация BlenderCAM в списке аддоно Blender'a](#enable-blendercam-add-on)
 * [Обновление BlenderCAM](#updating-blendercam)
-* [Начало работы с BlenderCAM](#Начало-работы-с-blendercam)
 
 ## Dependencies
 * Blendercam requires Shapely to be installed to the site packages of Blender Python.
@@ -54,13 +53,5 @@ The easiest way to install is not to install but tell Blender where to find the 
 
 After git finishes updating blendercam you can run blender.  If blender was already running then restart it ie close blender and then start it.
 
-#Начало работы с BlenderCAM
-Работа с BlenderCAM осуществляются через настройки режима рендеринга.  
-
-  * **1** - Выберете **Blender CAM** в качестве рендерного движка   
-![engine select](https://cloud.githubusercontent.com/assets/648108/12068843/657a5bd6-afed-11e5-9222-f6064fa241d6.png)
-  * **2** - Выберите режим редактирования настроек ("**Properties**")
-  * **3** - Интерфейс BlenderCAM доступен через секцию настроек рендера ("**Render**")  
-                       ![CAM mode](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)  
 
 ___
