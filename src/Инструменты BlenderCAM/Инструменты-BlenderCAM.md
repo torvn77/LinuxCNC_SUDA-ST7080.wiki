@@ -8,8 +8,6 @@ Blendercam has a number of curve operators that will modify selected curves to m
 * [Silhouette Offset](Инструменты-BlenderCAM#silhouette-offset)
 * [C-Remove Doubles](Инструменты-BlenderCAM#c-remove-doubles)
 
-## 
-
 ## View Blendercam Tools
 * **0** Open Tool Shelf  
 If the Tool Shelf is not visible on the left of the 3D view then use the short cut **T** or use the mouse to left button select the small **+** near the top left border of the 3D view.  
