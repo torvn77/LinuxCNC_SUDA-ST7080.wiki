@@ -21,12 +21,3 @@
     * [Стратегия "Medial axis"](Стратегия-Medial-axis)  
     * [Стратегия "Waterline"](Стратегия-Waterline)  
 
-### Этот параметр был в мануальнике, но его в самом Blendercam он мне не попадался, что с ним делать пока не знаю.
-Этой опции ни в одной стратегии нет: **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material,  
-and want also to save the cutter. If you set up to climb movement, it goes with climb into material,  
-then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface.  
-Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths If  
-you don't know what this all means, don't use this function.
-
-
-
