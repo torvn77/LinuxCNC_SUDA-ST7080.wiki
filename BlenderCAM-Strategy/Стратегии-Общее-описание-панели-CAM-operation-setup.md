@@ -1,3 +1,4 @@
+[[BlenderCAM-Strategy/CAM-operation-setup.png|alt=octocat]]
 * **Number of axis**  число используемых в стратегии осей
 * **Strategy**  
 Выпадающий спиок для выбора реализуемой в операции стратегии.  
