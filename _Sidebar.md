@@ -31,7 +31,7 @@
     * [Silhouette Offset](Инструменты-BlenderCAM#silhouette-offset)  
     * [C-Remove Doubles](Инструменты-BlenderCAM#c-remove-doubles)  
   * Описание секций  
-    * [Создание мультиоперационных NC программ](wiki/src/BlenderCAM Panel Descriptions/Создание-мультиоперационных-nc-программ)  
+    * [Создание мультиоперационных NC программ](wiki/src/BlenderCAMPanelDescriptions/Создание-мультиоперационных-nc-программ)  
  (**Секция** CAM chains)  
     * [Создание операций и их вывод в файлы NC программ](Создание-операций-и-их-вывод-в-файлы-NC-программ)  
  (**Секция** CAM operation)  
