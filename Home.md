@@ -1,1 +1,1 @@
-[Carve](src/a/b/c)  
+[Carve](body.ru)  
