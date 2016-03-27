@@ -1,4 +1,4 @@
-[[![CAM-operation-setup.png](BlenderCAM-Strategy/CAM-operation-setup.png)]]
+[[![CAM-operation-setup.png](./BlenderCAM-Strategy/CAM-operation-setup.png)]]
 * **Number of axis**  число используемых в стратегии осей
 * **Strategy**  
 Выпадающий спиок для выбора реализуемой в операции стратегии.  
