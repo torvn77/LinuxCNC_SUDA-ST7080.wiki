@@ -1,9 +1,9 @@
 * [Введение](home)   
 * Интефейс BlenderCAM  
   * [Общее описание интерфейса](Общее-описание-интерфейса)  
-  * Стратегии BlenderCam (перевод 80%)
-    * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)
-    * [Стратегия "Circles"](Стратегия-Circles)
+  * Стратегии BlenderCam (перевод 80%)  
+    * [Общее описание панели "CAM operation setup"](Стратегии-Общее-описание-панели-CAM-operation-setup)  
+    * [Стратегия "Circles"](Стратегия-Circles)  
     * [Стратегия "Block"](Стратегия-Block)  
     * [Стратегия "Carve"](Стратегия-Carve)  
     * [Стратегия "Crazy path"](Стратегия-Crazy-path)  
