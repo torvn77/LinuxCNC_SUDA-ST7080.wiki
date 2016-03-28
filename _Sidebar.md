@@ -1,7 +1,4 @@
-* [Введение](home)  
-* [Термины и концептуальное описание BlenderCAM](Термины-и-концептуальное-описание-BlenderCAM)  
-* анг [Установка BlenderCAM](Установка-blendercam)  
-* анг [Установка и настройка библиотеки OpenCAMLib](Установка и настройка библиотеки OpenCAMLib)  
+* [Введение](home)   
 * Интефейс BlenderCAM  
   * [Общее описание интерфейса](Общее-описание-интерфейса)  
     * (**n**)  
@@ -59,3 +56,7 @@
  (**Секция** Pack curves on sheet)  
     * заготовка, что там не понимаю[slice model to plywood sheets](slice-model-to-plywood-sheets)  
  (**Секция** Slice model to plywood sheets)  
+
+* [Термины и концептуальное описание BlenderCAM](Термины-и-концептуальное-описание-BlenderCAM)  
+* анг [Установка BlenderCAM](Установка-blendercam)  
+* анг [Установка и настройка библиотеки OpenCAMLib](Установка и настройка библиотеки OpenCAMLib) 
